@@ -63,7 +63,7 @@
 
     .epigraph {
       max-width: 760px;
-      margin-top: 64px;
+      margin-top: 40px;
     }
 
     .epigraph blockquote {
@@ -361,8 +361,19 @@
         max-width: 1120px;
       }
 
+      .intro {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 56px;
+        align-items: center;
+      }
+
+      .epigraph {
+        margin-top: 0;
+      }
+
       .epigraph blockquote {
-        font-size: 1.45rem;
+        font-size: 1.25rem;
         line-height: 1.6;
       }
 
@@ -443,19 +454,28 @@
 
     <!-- Name, subtitle and contact links -->
     <div class="intro">
-      <h1>Isaac Slavens</h1>
-      <p class="subtitle">Economics and Financial Management Student at Wilfrid Laurier University</p>
-      <p class="contact-links">
-        <a href="https://www.linkedin.com/in/isaac-slavens" target="_blank">LinkedIn</a>
-        <span>Email: isaac.slavens@gmail.com</span>
-      </p>
-     <p class="contact-links" style="margin-top: 8px">
-    <a href="tracker/" target="_blank" rel="noopener noreferrer">Sovereign Debt Simulator &rarr;</a>
-</p>
-<p class="contact-links" style="margin-top: 8px">
-    <a href="https://www.econdata.xyz" target="_blank" rel="noopener noreferrer">EconData: my simple and open macroeconomic history database &rarr;</a>
-</p>
-</div>
+      <div class="intro-main">
+        <h1>Isaac Slavens</h1>
+        <p class="subtitle">Economics and Financial Management Student at Wilfrid Laurier University</p>
+        <p class="contact-links">
+          <a href="https://www.linkedin.com/in/isaac-slavens" target="_blank">LinkedIn</a>
+          <span>Email: isaac.slavens@gmail.com</span>
+        </p>
+        <p class="contact-links" style="margin-top: 8px">
+          <a href="tracker/" target="_blank" rel="noopener noreferrer">Sovereign Debt Simulator &rarr;</a>
+        </p>
+        <p class="contact-links" style="margin-top: 8px">
+          <a href="https://www.econdata.xyz" target="_blank" rel="noopener noreferrer">EconData: my simple and open macroeconomic history database &rarr;</a>
+        </p>
+      </div>
+
+      <div class="epigraph">
+        <blockquote>
+          "Unless we think of our civilization as something that's going to stretch out into the future, we won't do the job of living well today."
+        </blockquote>
+        <p class="attribution">Hyman Minsky</p>
+      </div>
+    </div>
 
     <h2 class="section-label">Research</h2>
 
@@ -636,14 +656,6 @@
         </a>
       </li>
     </ul>
-
-    <div class="epigraph">
-      <blockquote>
-        "Unless we think of our civilization as something that's going to stretch out into the future, we won't do the job of living well today."
-      </blockquote>
-      <p class="attribution">Hyman Minsky</p>
-    </div>
-
 
 <hr class="divider">
 
