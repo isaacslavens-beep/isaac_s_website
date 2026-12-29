@@ -414,6 +414,50 @@
       color: #3d5a80;
     }
 
+    /* Project links under the contact details */
+    .projects {
+      margin-top: 24px;
+      background: #ffffff;
+      border: 1px solid #dcdce0;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .projects a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 20px;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .projects a + a {
+      border-top: 1px solid #dcdce0;
+    }
+
+    .projects a:hover {
+      background: #f3f6fa;
+    }
+
+    .projects a:hover .article-arrow {
+      transform: translateX(3px);
+    }
+
+    .project-title {
+      display: block;
+      font-weight: 500;
+      color: #3d5a80;
+    }
+
+    .project-detail {
+      display: block;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: #4a5568;
+    }
+
     /* Title and date above each research item */
     .research-head {
       display: flex;
@@ -461,15 +505,28 @@
           <a href="https://www.linkedin.com/in/isaac-slavens" target="_blank">LinkedIn</a>
           <span>Email: isaac.slavens@gmail.com</span>
         </p>
-        <p class="contact-links" style="margin-top: 8px">
-          <a href="tracker/" target="_blank" rel="noopener noreferrer">Sovereign Debt Simulator &rarr;</a>
-        </p>
-            </p>
-         <p class="contact-links" style="margin-top: 8px">
-          <a href="https://economics.isaacslavens.com" target="_blank" rel="noopener noreferrer">Economics.isaacslavens.com: The best way to explore monetary policy and macro data for Canada, U.S., Europe, and Japan &rarr;</a>
-        </p>
-        <p class="contact-links" style="margin-top: 8px">
-          <a href="https://www.courtsaga.com" target="_blank" rel="noopener noreferrer">CourtSaga: The best way to explore tennis data &rarr;</a>
+        <div class="projects">
+          <a href="tracker/" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="project-title">Sovereign Debt Simulator</span>
+            </span>
+            <svg class="article-arrow" width="20" height="20" aria-hidden="true"><use href="#chevron"/></svg>
+          </a>
+          <a href="https://economics.isaacslavens.com" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="project-title">Economics.isaacslavens.com</span>
+              <span class="project-detail">The best way to explore monetary policy and macro data for Canada, U.S., Europe, and Japan</span>
+            </span>
+            <svg class="article-arrow" width="20" height="20" aria-hidden="true"><use href="#chevron"/></svg>
+          </a>
+          <a href="https://www.courtsaga.com" target="_blank" rel="noopener noreferrer">
+            <span>
+              <span class="project-title">CourtSaga</span>
+              <span class="project-detail">The best way to explore tennis data</span>
+            </span>
+            <svg class="article-arrow" width="20" height="20" aria-hidden="true"><use href="#chevron"/></svg>
+          </a>
+        </div>
       </div>
 
       <div class="epigraph">
