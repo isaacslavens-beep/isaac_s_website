@@ -1,134 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- The same icon as the homepage -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🟠</text></svg>">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sovereign Debt Simulator | Isaac Slavens</title>
-  <meta name="description" content="A scenario tool that projects government debt, interest rates and the loss of a currency's purchasing power for the United States, Japan and Canada. Not a forecast and not financial advice.">
-  <link rel="stylesheet" href="js/vendor/uPlot.min.css">
-  <link rel="stylesheet" href="css/tracker.css">
+  <meta charset="utf-8">
+  <title>Debt simulator</title>
+  <link rel="canonical" href="https://economics.isaacslavens.com/debt-simulator">
+  <script>
+    location.replace("https://economics.isaacslavens.com/debt-simulator" + location.search + location.hash);
+  </script>
+  <meta http-equiv="refresh" content="0; url=https://economics.isaacslavens.com/debt-simulator">
 </head>
 <body>
-
-  <!-- Top bar: link to the homepage, the tool's name, country tabs -->
-  <header class="topbar">
-    <a class="home-link" href="../">&larr; Homepage</a>
-    <span class="brand">Sovereign Debt Simulator</span>
-    <nav class="tabs segmented" id="country-tabs" aria-label="Country"></nav>
-  </header>
-
-  <div class="layout">
-
-    <!-- What the tool does, the same for every country and the first thing
-         on the page. On a narrow screen the settings sit below the charts,
-         so "on the right" becomes "below". -->
-    <section class="intro">
-      <p class="intro-lead">This model estimates the debt/GDP ratio and interest rate environment for the next 30 years based on the macro conditions <span class="wide-only">on the right</span><span class="narrow-only">below</span>.</p>
-      <p class="intro-action">Adjust the numbers to see how they impact the results.</p>
-    </section>
-
-    <!-- Results: the country, the headline figures and the two charts -->
-    <main class="results">
-      <div class="title-row">
-        <!-- The country's flag and name. Flag images are from Wikimedia Commons. -->
-        <h1>
-          <img id="flag" class="flag" alt="" hidden>
-          <span id="chart-title">Sovereign Debt Simulator</span>
-        </h1>
-        <p class="meta" id="chart-meta"></p>
-      </div>
-
-      <!-- Shown only if something goes wrong -->
-      <p class="error" id="error" role="alert" hidden></p>
-
-      <!-- The headline figures, one card each. ui.js fills them in. -->
-      <div class="stats" id="stats"></div>
-
-      <!-- The two charts, side by side -->
-      <div class="charts">
-        <section class="card">
-          <div class="card-head">
-            <h2>Debt</h2>
-            <span class="units">Percent of GDP</span>
-          </div>
-          <div id="chart-debt" class="chart"></div>
-        </section>
-        <section class="card">
-          <div class="card-head">
-            <h2>Interest rates</h2>
-            <span class="units">Percent</span>
-          </div>
-          <div id="chart-yields" class="chart"></div>
-        </section>
-      </div>
-
-      <div class="chart-footer">
-        <p class="key" id="zone-key">
-          <span><span class="swatch swatch-history"></span>History</span>
-          <span><span class="swatch swatch-projection"></span>Projection</span>
-          <span><span class="swatch swatch-stress"></span>Fiscal stress</span>
-        </p>
-        <p class="chart-hint">Hover to compare years across both charts</p>
-        <div class="chart-tools">
-          <button type="button" id="copy-link" hidden>Copy link to this scenario</button>
-        </div>
-      </div>
-
-      <div class="warning" id="warning" role="status" hidden>
-        <p>
-          <span id="warning-text"></span>
-          <button type="button" class="info" id="warning-why" aria-expanded="false"
-                  aria-controls="warning-more" aria-label="What does this mean?">?</button>
-        </p>
-        <p id="warning-more" hidden></p>
-      </div>
-    </main>
-
-    <!-- Side panel: the controls. ui.js fills it in from data/presets.json -->
-    <aside class="panel card" aria-label="Scenario controls">
-      <form id="controls" onsubmit="return false">
-        <div class="card-head">
-          <h2>Settings</h2>
-          <button type="button" class="quiet" id="reset">Reset</button>
-        </div>
-        <div id="main-controls"></div>
-
-        <h3>Scenarios</h3>
-        <div id="scenario-controls"></div>
-      </form>
-    </aside>
-
-    <!-- Below the charts: the working, the advanced settings and the notes -->
-    <div class="more">
-      <details class="card" id="how">
-        <summary>How the figures are calculated</summary>
-        <div id="how-body"></div>
-      </details>
-
-      <details class="card" id="advanced" open>
-        <summary>Advanced settings</summary>
-        <div id="advanced-controls" class="advanced-grid"></div>
-      </details>
-
-      <section class="card notes">
-        <h2>Data and coverage</h2>
-        <p id="source-line"></p>
-        <p id="coverage-line"></p>
-      </section>
-    </div>
-
-  </div>
-
-  <footer class="footer">
-    <p>This is a scenario tool with adjustable assumptions. It is not a forecast. Nothing here is financial advice.</p>
-    <p><a href="https://github.com/isaacslavens-beep/isaac_s_website/tree/main/tracker">Code for this tool</a></p>
-  </footer>
-
-  <script src="js/vendor/uPlot.iife.min.js"></script>
-  <script src="js/model.js"></script>
-  <script src="js/charts.js"></script>
-  <script src="js/ui.js"></script>
+  <p><a href="https://economics.isaacslavens.com/debt-simulator">Debt simulator</a></p>
 </body>
 </html>
